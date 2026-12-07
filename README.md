@@ -11,13 +11,13 @@ The purpose of Keemah is to standardize construction cost planning and deliver a
 ## Overview
 **Keemah** (a product by [Cost Umbrella](https://costumbrella.com)) is a native cross-platform (**iOS & Android**) construction cost intelligence and estimation application built for the **GCC market** (Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, and Oman).
 
-Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engineers, Contractors, and Developers to generate instant, market-aligned **Rough Order of Magnitude (ROM)** estimates, analyze material rates, and forecast project cashflows on the go—adhering to international **NRM1 RICS** and **CSI MasterFormat** standards.
+Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engineers, Contractors, and Developers to generate instant, market-aligned **Rough Order of Magnitude (ROM)** estimates, analyze material rates, and forecast project cashflows on the go adhering to international **NRM1 RICS** and **CSI MasterFormat** standards.
 
 ---
 
 ## Application Walkthrough & Demo
 
-[![Keemah Construction Cost Estimation App Demo](https://youtube.com)](https://youtube.com)
+[[Keemah Construction Cost Estimation App Demo](https://youtube.com)](https://youtube.com)
 
 ---
 
