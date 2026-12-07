@@ -4,7 +4,8 @@ The purpose of Keemah is to standardize construction cost planning and deliver a
 
 > **Source Code Notice:** The source code for this cross-platform mobile application is hosted in a **Private Repository** to protect proprietary cost benchmarks, estimation algorithms, and intellectual property.
 > 
-> **To Request Code Access:** Email me directly at `waqaasahmed2345@gmail.com` with your **GitHub Username** and company/purpose, or **[Open Gmail Compose](https://google.com)** directly.
+> **To Request Code Access:** Email me directly at `waqaasahmed2345@gmail.com` with your **GitHub Username** and company/purpose, or **[Open Gmail Compose](https://mail.google.com/mail/?view=cm&fs=1&to=waqaasahmed2345@gmail.com&su=Code%20Access%20Request%20-%20Keemah%20App)**
+ directly.
 
 ---
 
@@ -17,9 +18,9 @@ Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engin
 
 ## Application Walkthrough & Demo
 
-[![Keemah Construction Cost Estimation App Demo](https://youtube.com)](https://youtube.com)
+[![Keemah Construction Cost Estimation App Demo](https://img.youtube.com/vi/muqB027aTL8/maxresdefault.jpg)](https://www.youtube.com/watch?v=muqB027aTL8)
 
-* **Direct Video Link:** https://youtube.com
+* **Direct Video Link:** https://www.youtube.com/watch?v=muqB027aTL8
 
 ---
 
@@ -43,12 +44,12 @@ Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engin
 * **UI & Animations:** React Native Reanimated, Gesture Handler, Linear Gradient, SVG, Gifted Charts
 * **Networking & Storage:** Axios (REST APIs), Async Storage
 * **Localization:** `i18next` & `react-i18next`
-* **Monetization & Media:** Apple In-App Purchase (IAP), Stripe, Razorpay, Cloudinary
-* **Backend Ecosystem:** Connected to Node.js / Express & MongoDB backend ([https://costumbrella.com](https://costumbrella.com))
+* **Monetization & Media:** Apple In-App Purchase (IAP), Stripe, Cloudinary
+* **Backend Ecosystem:** Connected to Node.js / Express & MongoDB backend ([https://keemah.costumbrella.com](https://keemah.costumbrella.com))
 
 ---
 
 ## Contact & Portfolio
-* **GitHub:** https://github.com
-* **Live Web Platform:** https://costumbrella.com
+* **GitHub:** https://github.com/waqaasahmed2345-art
+* **Live Web Platform:** https://keemah.costumbrella.com
 * **Email:** `waqaasahmed2345@gmail.com`
