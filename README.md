@@ -4,7 +4,7 @@ The purpose of Keemah is to standardize construction cost planning and deliver a
 
 > **Source Code Notice:** The source code for this cross-platform mobile application is hosted in a **Private Repository** to protect proprietary cost benchmarks, estimation algorithms, and intellectual property.
 > 
-> **[Click Here to Request Code Access via Gmail](https://google.com)**
+> **To Request Code Access:** Email me directly at `waqaasahmed2345@gmail.com` with your **GitHub Username** and company/purpose, or **[Open Gmail Compose](https://google.com)** directly.
 
 ---
 
@@ -17,7 +17,9 @@ Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engin
 
 ## Application Walkthrough & Demo
 
-[[Keemah Construction Cost Estimation App Demo](https://youtube.com)](https://youtube.com)
+[![Keemah Construction Cost Estimation App Demo](https://youtube.com)](https://youtube.com)
+
+* **Direct Video Link:** https://youtube.com
 
 ---
 
@@ -47,6 +49,6 @@ Built with **React Native CLI**, the app empowers Quantity Surveyors, Cost Engin
 ---
 
 ## Contact & Portfolio
-* **GitHub:** [@waqaasahmed2345-art](https://github.com)
-* **Live Web Platform:** [https://costumbrella.com](https://costumbrella.com)
-* **Email:** waqaasahmed2345@gmail.com
+* **GitHub:** https://github.com
+* **Live Web Platform:** https://costumbrella.com
+* **Email:** `waqaasahmed2345@gmail.com`
